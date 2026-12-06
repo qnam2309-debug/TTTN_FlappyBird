@@ -13,8 +13,8 @@ const GRAVITY = 1500, FLAP = -430, MAX_FALL = 700, SPEED = 150; // Vận tốc &
 const SPACING = 200;                         // Khoảng cách giữa các đợt cột
 export const RESTART_LOCK = 500;             // Thời gian khóa (ms) sau khi chết trước khi cho chơi lại
 
-export const SCORE_SPIKES_THRESHOLD = 2;    // Mốc xuất hiện gai nhọn (>= 40 điểm)
-export const SCORE_MOVING_THRESHOLD = 5;    // Mốc xuất hiện cột di chuyển lên xuống (>= 60 điểm)
+export const SCORE_SPIKES_THRESHOLD = 40;    // Mốc xuất hiện gai nhọn (>= 40 điểm)
+export const SCORE_MOVING_THRESHOLD =60;    // Mốc xuất hiện cột di chuyển lên xuống (>= 60 điểm)
 export const SPIKE_H = 18;                   // Chiều cao gai nhọn (px)
 
 // Tạo ngẫu nhiên độ cao và thuộc tính đặc biệt của cột (gai nhọn, di chuyển lên xuống)
